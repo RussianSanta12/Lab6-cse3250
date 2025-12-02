@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: workers-service
+spec:
+  selector:
+    app: coin-workers
+  type: ClusterIP
+  ports:
+    - name: app1
+      port: 5001
+      targetPort: 5001
+    - name: app2
+      port: 5002
+      targetPort: 5002
